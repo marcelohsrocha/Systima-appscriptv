@@ -1,0 +1,20 @@
+{
+  ".grafo/fontes/servidor/Code.js": {
+    "mtime": 1796145448.7838092,
+    "seen": 1796145449.163908,
+    "ast_hash": "265fdd97fbad97ce6cdbd91982274a62",
+    "semantic_hash": "265fdd97fbad97ce6cdbd91982274a62"
+  },
+  ".grafo/fontes/tela/Importar.js": {
+    "mtime": 1796145448.7848473,
+    "seen": 1796145449.1639128,
+    "ast_hash": "afa57b1e1ed154355d1b2236ddd68e35",
+    "semantic_hash": "afa57b1e1ed154355d1b2236ddd68e35"
+  },
+  ".grafo/fontes/tela/Index.js": {
+    "mtime": 1796145448.7900138,
+    "seen": 1796145449.163915,
+    "ast_hash": "2a26b6aec94050fa4b52ee1a787211df",
+    "semantic_hash": "2a26b6aec94050fa4b52ee1a787211df"
+  }
+}
